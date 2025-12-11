@@ -15,11 +15,11 @@ namespace WebApplication1.Controllers
             [FromQuery(Name = "hub.verify_token")] string verify_token
         )
         {
-            const string VERIFY_TOKEN = "holaa"; // tu token en Meta debe ser exactamente este
+            const string VERIFY_TOKEN = "holaa"; // el token en Meta debe ser exactamente este
 
             if (mode == "subscribe" && verify_token == VERIFY_TOKEN)
             {
-                // Meta exige responder solo el challenge como texto plano
+                
                 return Content(challenge, "text/plain");
             }
 
@@ -67,7 +67,7 @@ namespace WebApplication1.Controllers
             System.IO.File.WriteAllText("ultimo_evento.json",
                 JsonSerializer.Serialize(ultimoEvento));
 
-            // Siempre responde 200 OK para que WhatsApp no marque error
+            
             return Ok(new { status = "recibido" });
         }
 
