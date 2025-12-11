@@ -1,0 +1,3 @@
+mensaje_recibido=Cancelar Requisición
+id_wa=wamid.HBgNNTIxODcxMzMzNzM5NxUCABIYIEFDN0Y1NUQ3M0JBNjI4NTkzODY3NENFQUIxMUMwNTcwAA==
+telefono_wa=5218713337397
